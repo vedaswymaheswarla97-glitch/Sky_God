@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SKYGOD – Smart Weather Monitoring System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<aside id="side">
+<div class="logo">SKYGOD</div><div class="tag">See Beyond the Sky.</div>
+<nav id="nav"></nav>
+</aside>
+<main>
+<div class="top">
+<button class="btn g" id="burger" aria-label="Menu">☰</button>
+<form id="sf"><input id="q" placeholder="Search city…" aria-label="Search city"><button class="btn">Search</button></form>
+<button class="btn g" id="geo" title="Use my location">📍</button>
+<button class="btn g" id="un">°C</button>
+<button class="btn g" id="rf" title="Refresh">⟳</button>
+<select id="fxs" aria-label="Weather effect" title="Preview weather effect"><option value="auto">✨ Auto effect</option><option value="sun">☀️ Sunny</option><option value="part">🌤️ Partly cloudy</option><option value="cloud">☁️ Cloudy</option><option value="fog">🌫️ Fog</option><option value="rain">🌧️ Rain</option><option value="storm">⛈️ Thunderstorm</option><option value="snow">❄️ Snow</option><option value="night">🌙 Clear night</option></select>
+</div>
+<div id="stat" class="sub" style="margin-bottom:12px"></div>
+<div id="view"></div>
+</main>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
